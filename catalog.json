@@ -1,0 +1,768 @@
+{
+  "checkedOn": "2026-11-30T00:00:00Z",
+  "tools": [
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "spotify music",
+      "category": "Streaming",
+      "id": "spotify",
+      "name": "Spotify Premium",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open your Spotify account page in a browser (not the app).",
+            "Go to Your plan → Change plan.",
+            "Choose Cancel Premium and confirm.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://www.spotify.com/account/subscription/",
+          "headline": "3 months for ₹99",
+          "kind": "introPrice",
+          "note": "Only for accounts that have never had Premium.",
+          "offerEnds": "2026-12-14T18:30:00Z",
+          "priceAfter": 139,
+          "pricePeriod": "month",
+          "signupURL": "https://www.spotify.com/in-en/premium/",
+          "trialDays": 90
+        },
+        "US": {
+          "cancelSteps": [
+            "Open your Spotify account page in a browser (not the app).",
+            "Go to Your plan → Change plan.",
+            "Choose Cancel Premium and confirm."
+          ],
+          "cancelURL": "https://www.spotify.com/account/subscription/",
+          "cardRequired": true,
+          "headline": "3 months free",
+          "kind": "freeTrial",
+          "note": "Only for accounts that have never had Premium.",
+          "offerEnds": "2026-12-30T18:30:00Z",
+          "priceAfter": 12.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.spotify.com/us/premium/",
+          "trialDays": 90
+        }
+      },
+      "symbol": "music.note",
+      "tagline": "Ad-free music and podcasts",
+      "tintHex": "#1DB954",
+      "website": "spotify.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "youtube",
+      "category": "Streaming",
+      "id": "youtube",
+      "name": "YouTube Premium",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Purchases and memberships on YouTube.",
+            "Select YouTube Premium → Deactivate.",
+            "Tap Continue to cancel and confirm."
+          ],
+          "cancelURL": "https://www.youtube.com/paid_memberships",
+          "cardRequired": true,
+          "headline": "1 month free",
+          "kind": "freeTrial",
+          "note": "For new subscribers.",
+          "priceAfter": 15.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.youtube.com/premium",
+          "trialDays": 30
+        }
+      },
+      "symbol": "play.rectangle.fill",
+      "tagline": "No ads, background play, YouTube Music",
+      "tintHex": "#FF0033",
+      "website": "youtube.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "amazon prime video",
+      "category": "Streaming",
+      "id": "prime",
+      "name": "Amazon Prime",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open Your Prime Membership.",
+            "Tap Manage membership → End membership.",
+            "Confirm on each screen.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://www.amazon.in/gp/primecentral",
+          "cardRequired": true,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "Only for eligible accounts. Yearly plan is ₹1,499.",
+          "priceAfter": 299,
+          "pricePeriod": "month",
+          "signupURL": "https://www.amazon.in/prime",
+          "trialDays": 30
+        },
+        "US": {
+          "cancelSteps": [
+            "Open Your Prime Membership.",
+            "Tap Manage membership → End membership.",
+            "Keep tapping the cancel option on each screen until it confirms."
+          ],
+          "cancelURL": "https://www.amazon.com/gp/primecentral",
+          "cardRequired": true,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "Students can get 6 months free.",
+          "priceAfter": 14.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.amazon.com/amazonprime",
+          "trialDays": 30
+        }
+      },
+      "symbol": "shippingbox.fill",
+      "tagline": "Fast delivery, Prime Video and more",
+      "tintHex": "#00A8E1",
+      "website": "amazon.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "amazon kindle",
+      "category": "Books & Audio",
+      "id": "kindle",
+      "name": "Kindle Unlimited",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open Kindle Unlimited settings on Amazon.in.",
+            "Choose Cancel Kindle Unlimited membership.",
+            "Confirm the cancellation.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://www.amazon.in/kindle-dbs/ku/ku-central",
+          "cardRequired": true,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "Sometimes extended to 2–3 months during big sales.",
+          "priceAfter": 169,
+          "pricePeriod": "month",
+          "signupURL": "https://www.amazon.in/kindle-dbs/hz/subscribe/ku",
+          "trialDays": 30
+        },
+        "US": {
+          "cancelSteps": [
+            "Open Kindle Unlimited settings on Amazon.",
+            "Choose Cancel Kindle Unlimited membership.",
+            "Confirm the cancellation."
+          ],
+          "cancelURL": "https://www.amazon.com/kindle-dbs/ku/ku-central",
+          "cardRequired": true,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "Some sources say it's now called Kindle+.",
+          "priceAfter": 11.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.amazon.com/kindle-dbs/hz/subscribe/ku",
+          "trialDays": 30
+        }
+      },
+      "symbol": "book.fill",
+      "tagline": "Read millions of ebooks",
+      "tintHex": "#FF9900",
+      "website": "amazon.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "audible audiobooks",
+      "category": "Books & Audio",
+      "id": "audible",
+      "name": "Audible",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Account details on audible.com (cancelling in the app isn't supported).",
+            "Use any credits you have left first.",
+            "Click Cancel membership and follow the prompts."
+          ],
+          "cancelURL": "https://www.audible.com/account/overview",
+          "cardRequired": true,
+          "headline": "3 months for $0.99/mo",
+          "kind": "introPrice",
+          "note": "A standard 30-day free trial may also be offered.",
+          "offerEnds": "2026-12-27T18:30:00Z",
+          "priceAfter": 8.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.audible.com",
+          "trialDays": 90
+        }
+      },
+      "symbol": "headphones",
+      "tagline": "Audiobooks and podcasts",
+      "tintHex": "#F7991C",
+      "website": "audible.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "apple tv",
+      "category": "Streaming",
+      "id": "appletv",
+      "name": "Apple TV",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Apple TV.",
+            "Tap Cancel Free Trial."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "New Apple devices sometimes include extra free months.",
+          "priceAfter": 14.99,
+          "pricePeriod": "month",
+          "signupURL": "https://tv.apple.com",
+          "trialDays": 7
+        }
+      },
+      "symbol": "tv.fill",
+      "tagline": "Apple Originals shows and films",
+      "tintHex": "#1C1C1E",
+      "website": "apple.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "canva",
+      "category": "Design",
+      "id": "canva",
+      "name": "Canva Pro",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open Settings → Billing & plans.",
+            "Select your Pro plan → Cancel subscription.",
+            "Confirm the cancellation.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://www.canva.com/settings/billing-and-plans",
+          "cardRequired": true,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "Check the trial length shown at sign-up. Yearly plan is ₹3,999.",
+          "priceAfter": 499,
+          "pricePeriod": "month",
+          "signupURL": "https://www.canva.com/pro/",
+          "trialDays": 30
+        },
+        "US": {
+          "cancelSteps": [
+            "Open Settings → Billing & plans.",
+            "Select your Pro plan → Cancel subscription.",
+            "Confirm the cancellation."
+          ],
+          "cancelURL": "https://www.canva.com/settings/billing-and-plans",
+          "cardRequired": true,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "One trial per account. Yearly plan is $144.",
+          "priceAfter": 18,
+          "pricePeriod": "month",
+          "signupURL": "https://www.canva.com/pro/",
+          "trialDays": 30
+        }
+      },
+      "symbol": "paintpalette.fill",
+      "tagline": "Premium templates, brand kit, background remover",
+      "tintHex": "#7D2AE8",
+      "website": "canva.com"
+    },
+    {
+      "appStoreCountry": "in",
+      "appStoreSearch": "myjio",
+      "category": "Design",
+      "id": "canva-jio",
+      "name": "Canva Pro via Jio",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Before the free year ends, open Canva → Settings → Billing & plans.",
+            "Turn off auto-renew if you added a payment method.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://www.canva.com/settings/billing-and-plans",
+          "cardRequired": false,
+          "headline": "12 months free",
+          "kind": "telecomBundle",
+          "note": "Only on select Jio recharge plans.",
+          "priceAfter": 499,
+          "pricePeriod": "month",
+          "signupURL": "https://www.jio.com",
+          "trialDays": 365
+        }
+      },
+      "symbol": "antenna.radiowaves.left.and.right",
+      "tagline": "Canva Pro bundled with select Jio recharges",
+      "tintHex": "#0F3CC9",
+      "website": "jio.com"
+    },
+    {
+      "appStoreCountry": "in",
+      "appStoreSearch": "airtel thanks",
+      "category": "Design",
+      "id": "adobe-express-airtel",
+      "name": "Adobe Express via Airtel",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Before the free year ends, sign in at account.adobe.com/plans.",
+            "Choose Manage plan → Cancel your plan.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://account.adobe.com/plans",
+          "cardRequired": false,
+          "headline": "1 year free",
+          "kind": "telecomBundle",
+          "note": "Claim in the Airtel Thanks app. One claim per customer.",
+          "offerEnds": "2027-01-27T18:30:00Z",
+          "pricePeriod": "month",
+          "signupURL": "https://www.airtel.in/airtel-thanks-app",
+          "trialDays": 365
+        }
+      },
+      "symbol": "wand.and.stars",
+      "tagline": "Adobe Express Premium for Airtel customers",
+      "tintHex": "#E4002B",
+      "website": "airtel.in"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "jasper ai",
+      "category": "AI",
+      "id": "jasper",
+      "name": "Jasper",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Settings → Billing.",
+            "Choose Cancel subscription.",
+            "Confirm the cancellation."
+          ],
+          "cancelURL": "https://app.jasper.ai/settings/billing",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "Pro plan, per seat. $59/month billed yearly.",
+          "priceAfter": 69,
+          "pricePeriod": "month",
+          "signupURL": "https://www.jasper.ai/pricing",
+          "trialDays": 7
+        }
+      },
+      "symbol": "pencil.and.scribble",
+      "tagline": "AI writing for marketing teams",
+      "tintHex": "#6E3DFF",
+      "website": "jasper.ai"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "apple music",
+      "category": "Streaming",
+      "id": "apple-music",
+      "name": "Apple Music",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Apple Music.",
+            "Tap Cancel Free Trial.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "1 month free",
+          "kind": "freeTrial",
+          "note": "New subscribers only.",
+          "priceAfter": 139,
+          "pricePeriod": "month",
+          "signupURL": "https://www.apple.com/in/apple-music/",
+          "trialDays": 30
+        },
+        "US": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Apple Music.",
+            "Tap Cancel Free Trial."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "1 month free",
+          "kind": "freeTrial",
+          "note": "New subscribers only. New Apple devices sometimes include extra months.",
+          "priceAfter": 11.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.apple.com/apple-music/",
+          "trialDays": 30
+        }
+      },
+      "symbol": "music.note",
+      "tagline": "100 million songs, lossless and Spatial Audio",
+      "tintHex": "#FA243C",
+      "website": "apple.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "linkedin",
+      "category": "Productivity",
+      "id": "linkedin",
+      "name": "LinkedIn Premium",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open LinkedIn Settings in a browser.",
+            "Go to Account preferences → Subscriptions & payments.",
+            "Choose Cancel subscription and confirm.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://www.linkedin.com/psettings/",
+          "cardRequired": true,
+          "headline": "1 month free",
+          "kind": "freeTrial",
+          "note": "One trial per account each year.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.linkedin.com/premium/products/",
+          "trialDays": 30
+        },
+        "US": {
+          "cancelSteps": [
+            "Open LinkedIn Settings in a browser.",
+            "Go to Account preferences → Subscriptions & payments.",
+            "Choose Cancel subscription and confirm.",
+            "If you subscribed in the app, cancel in Settings → your name → Subscriptions instead."
+          ],
+          "cancelURL": "https://www.linkedin.com/psettings/",
+          "cardRequired": true,
+          "headline": "1 month free",
+          "kind": "freeTrial",
+          "note": "One trial per account each year.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.linkedin.com/premium/products/",
+          "trialDays": 30
+        }
+      },
+      "symbol": "person.text.rectangle",
+      "tagline": "See who viewed your profile, InMail and job insights",
+      "tintHex": "#0A66C2",
+      "website": "linkedin.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "duolingo",
+      "category": "Learning",
+      "id": "duolingo",
+      "name": "Duolingo Super",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Duolingo.",
+            "Tap Cancel Free Trial.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "Trial length varies by account.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.duolingo.com",
+          "trialDays": 7
+        },
+        "US": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Duolingo.",
+            "Tap Cancel Free Trial."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "Trial length varies by account; some see 14 days or a month.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.duolingo.com",
+          "trialDays": 7
+        }
+      },
+      "symbol": "character.bubble",
+      "tagline": "No ads, unlimited hearts and practice",
+      "tintHex": "#58CC02",
+      "website": "duolingo.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "headspace",
+      "category": "Wellness",
+      "id": "headspace",
+      "name": "Headspace",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Headspace.",
+            "Tap Cancel Free Trial.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "14 days free",
+          "kind": "freeTrial",
+          "note": "Yearly plans sometimes come with a 14-day trial.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.headspace.com/subscriptions",
+          "trialDays": 14
+        },
+        "US": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Headspace.",
+            "Tap Cancel Free Trial.",
+            "If you signed up on the website, cancel under Account → Subscription on headspace.com."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "14 days free",
+          "kind": "freeTrial",
+          "note": "Yearly plans sometimes come with a 14-day trial.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.headspace.com/subscriptions",
+          "trialDays": 14
+        }
+      },
+      "symbol": "circle.circle",
+      "tagline": "Guided meditation, sleep and focus",
+      "tintHex": "#F47D31",
+      "website": "headspace.com"
+    },
+    {
+      "appStoreCountry": "us",
+      "appStoreSearch": "calm",
+      "category": "Wellness",
+      "id": "calm",
+      "name": "Calm",
+      "offers": {
+        "IN": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Calm.",
+            "Tap Cancel Free Trial.",
+            "If you paid with UPI, also cancel the AutoPay mandate in your UPI app (GPay, PhonePe or Paytm)."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "calm.com sometimes offers 14 days.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.calm.com",
+          "trialDays": 7
+        },
+        "US": {
+          "cancelSteps": [
+            "Open Settings → your name → Subscriptions.",
+            "Choose Calm.",
+            "Tap Cancel Free Trial.",
+            "If you signed up on calm.com, cancel under Profile → Manage Subscription."
+          ],
+          "cancelURL": "https://apps.apple.com/account/subscriptions",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "calm.com sometimes offers 14 days.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.calm.com",
+          "trialDays": 7
+        }
+      },
+      "symbol": "moon.stars",
+      "tagline": "Sleep stories, meditation and calming music",
+      "tintHex": "#3A6FD8",
+      "website": "calm.com"
+    },
+    {
+      "addedOn": "2026-11-30T00:00:00Z",
+      "appStoreCountry": "us",
+      "appStoreSearch": "paramount+",
+      "category": "Streaming",
+      "id": "paramount-plus",
+      "name": "Paramount+",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Sign in at paramountplus.com on a browser.",
+            "Open Account → Subscription.",
+            "Choose Cancel Subscription and confirm."
+          ],
+          "cancelURL": "https://www.paramountplus.com/account/",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "For new subscribers. Terms change often, so check the sign-up page before you start.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.paramountplus.com/",
+          "trialDays": 7
+        }
+      },
+      "symbol": "play.tv.fill",
+      "tagline": "Movies, live sports and CBS shows",
+      "tintHex": "#0064FF",
+      "website": "paramountplus.com"
+    },
+    {
+      "addedOn": "2026-11-30T00:00:00Z",
+      "appStoreCountry": "us",
+      "appStoreSearch": "crunchyroll",
+      "category": "Streaming",
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Account → Membership on crunchyroll.com.",
+            "Choose Cancel Membership.",
+            "Confirm on the last screen."
+          ],
+          "cancelURL": "https://www.crunchyroll.com/account/membership",
+          "cardRequired": true,
+          "headline": "14 days free",
+          "kind": "freeTrial",
+          "note": "New members only. Price shown is the Fan plan. Terms change often, so check the sign-up page before you start.",
+          "priceAfter": 7.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.crunchyroll.com/welcome",
+          "trialDays": 14
+        }
+      },
+      "symbol": "sparkles.tv.fill",
+      "tagline": "Anime library with new episodes after Japan airs",
+      "tintHex": "#F47521",
+      "website": "crunchyroll.com"
+    },
+    {
+      "addedOn": "2026-11-30T00:00:00Z",
+      "appStoreCountry": "us",
+      "appStoreSearch": "coursera",
+      "category": "Learning",
+      "id": "coursera-plus",
+      "name": "Coursera Plus",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Account Settings → Subscriptions on coursera.org.",
+            "Select Coursera Plus → Cancel subscription.",
+            "Confirm before the trial ends."
+          ],
+          "cancelURL": "https://www.coursera.org/account-settings",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "Monthly price shown. An annual plan is also sold. Terms change often, so check the sign-up page before you start.",
+          "priceAfter": 59,
+          "pricePeriod": "month",
+          "signupURL": "https://www.coursera.org/courseraplus",
+          "trialDays": 7
+        }
+      },
+      "symbol": "graduationcap.fill",
+      "tagline": "Unlimited courses and certificates",
+      "tintHex": "#0056D2",
+      "website": "coursera.org"
+    },
+    {
+      "addedOn": "2026-11-30T00:00:00Z",
+      "appStoreCountry": "us",
+      "appStoreSearch": "brilliant",
+      "category": "Learning",
+      "id": "brilliant",
+      "name": "Brilliant",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Account settings on brilliant.org (browser).",
+            "Go to Manage subscription.",
+            "Cancel and confirm. If you subscribed in the iPhone app, cancel in Apple Subscriptions instead."
+          ],
+          "cancelURL": "https://brilliant.org/account/settings/",
+          "cardRequired": true,
+          "headline": "7 days free",
+          "kind": "freeTrial",
+          "note": "Terms change often, so check the sign-up page before you start.",
+          "pricePeriod": "month",
+          "signupURL": "https://brilliant.org/",
+          "trialDays": 7
+        }
+      },
+      "symbol": "lightbulb.fill",
+      "tagline": "Hands-on math, science and computer science",
+      "tintHex": "#2BAE66",
+      "website": "brilliant.org"
+    },
+    {
+      "addedOn": "2026-11-30T00:00:00Z",
+      "appStoreCountry": "us",
+      "appStoreSearch": "strava",
+      "category": "Wellness",
+      "id": "strava",
+      "name": "Strava",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Open Settings → My Account on strava.com.",
+            "Choose Manage Membership → Cancel.",
+            "If billed by Apple, cancel in Apple Subscriptions."
+          ],
+          "cancelURL": "https://www.strava.com/account",
+          "cardRequired": true,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "New subscribers only. Terms change often, so check the sign-up page before you start.",
+          "priceAfter": 11.99,
+          "pricePeriod": "month",
+          "signupURL": "https://www.strava.com/subscribe",
+          "trialDays": 30
+        }
+      },
+      "symbol": "figure.run",
+      "tagline": "Track runs and rides with routes and training plans",
+      "tintHex": "#FC4C02",
+      "website": "strava.com"
+    },
+    {
+      "addedOn": "2026-11-30T00:00:00Z",
+      "appStoreCountry": "us",
+      "appStoreSearch": "jetbrains toolbox",
+      "category": "Developer",
+      "id": "jetbrains",
+      "name": "JetBrains All Products",
+      "offers": {
+        "US": {
+          "cancelSteps": [
+            "Sign in at account.jetbrains.com.",
+            "Trials end on their own and need no card.",
+            "If you buy a plan later, manage it under Licenses → Subscription."
+          ],
+          "cancelURL": "https://account.jetbrains.com/licenses",
+          "cardRequired": false,
+          "headline": "30 days free",
+          "kind": "freeTrial",
+          "note": "Trial runs per IDE and needs no card. Terms change often, so check the sign-up page before you start.",
+          "pricePeriod": "month",
+          "signupURL": "https://www.jetbrains.com/store/",
+          "trialDays": 30
+        }
+      },
+      "symbol": "hammer.fill",
+      "tagline": "IntelliJ, PyCharm, WebStorm and more",
+      "tintHex": "#FE315D",
+      "website": "jetbrains.com"
+    }
+  ],
+  "version": 1
+}
